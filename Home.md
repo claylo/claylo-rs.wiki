@@ -1,7 +1,6 @@
 # Roadmap
 
-Want to weigh in on what `claylo-rs` should support next? Add a 👍 to any issue tagged with the `roadmap` label. This page is refreshed with current vote counts a few times a day.
+Prioritized by community votes. Add :+1: to [open issues](https://github.com/claylo/claylo-rs/issues?q=is%3Aissue+is%3Aopen+label%3A${LABEL}) to vote!
 
-<!-- BEGIN GENERATED TABLE -->
+*Last updated: $(date -u +"%Y-%m-%d %H:%M UTC")*
 
-<!-- END GENERATED TABLE -->
