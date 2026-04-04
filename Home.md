@@ -2,13 +2,10 @@
 
 Prioritized by community votes. Add :+1: to [open issues](https://github.com/claylo/claylo-rs/issues?q=is%3Aissue+is%3Aopen+label%3Aroadmap) to vote!
 
-*Last updated: 2026-04-04 00:40 UTC*
+*Last updated: 2026-04-04 06:19 UTC*
 
 | Votes | Issue | Feature |
 |------:|:------|:--------|
-| 1 | [#27](https://github.com/claylo/claylo-rs/issues/27) | XDG Directory Compliance |
-| 1 | [#21](https://github.com/claylo/claylo-rs/issues/21) | Interactive Prompts |
-| 1 | [#19](https://github.com/claylo/claylo-rs/issues/19) | Progress and Spinners |
 | 0 | [#42](https://github.com/claylo/claylo-rs/issues/42) | Example Integration Tests |
 | 0 | [#41](https://github.com/claylo/claylo-rs/issues/41) | Config Schema Generation |
 | 0 | [#40](https://github.com/claylo/claylo-rs/issues/40) | Debug Bundle Export |
