@@ -2,7 +2,7 @@
 
 Prioritized by community votes. Add :+1: to [open issues](https://github.com/claylo/claylo-rs/issues?q=is%3Aissue+is%3Aopen+label%3Aroadmap) to vote!
 
-*Last updated: 2026-04-21 18:19 UTC*
+*Last updated: 2026-04-22 00:17 UTC*
 
 | Votes | Issue | Feature |
 |------:|:------|:--------|
